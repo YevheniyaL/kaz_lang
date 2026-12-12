@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Казахский · блок 6 · доп. слова от учителя · все уроки · карточки</title>
+<link rel="icon" href="data:image/svg+xml,<svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22><text%20y=%22.9em%22%20font-size=%2290%22>🌷</text></svg>">
+<style>
+  body { font-family: 'PT Sans', Arial, sans-serif; color: #222; max-width: 800px; margin: 20px auto; }
+  .instructions { background: #f2f5fa; border: 1px solid #c7d3e3; border-radius: 6px; padding: 14px 18px; font-size: 14px; line-height: 1.6; }
+  .instructions b { color: #1a3a66; }
+  .page-label { font-size: 13px; color: #888; margin: 6px 0 6px; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 24mm; border: 1px solid #333; }
+  .grid.p2 { page-break-before: always; margin-top: 20px; }
+  .cell { border: 1px dashed #999; display: flex; flex-direction: column; align-items: center;
+    justify-content: center; gap: 5px; font-size: 15px; text-align: center; padding: 4px; }
+  .cell .mark { font-family: 'Consolas', monospace; font-size: 10px; color: #777; letter-spacing: 0.04em; font-weight: normal; }
+  .cell.kk { font-weight: bold; }
+  .cell.blank { border-style: dashed; border-color: #ccc; }
+  @media print {
+    @page { size: A4; margin: 10mm; }
+    /* верхний отступ body (20px) НЕ обнулять: на листе 2 его заменяет
+       padding-top: 20px у .grid.p2 — иначе ряды карточек не совпадут.
+       По той же причине над сеткой не должно быть ничего видимого при печати:
+       метка урока живёт внутри ячейки (.cell .mark), а не в шапке листа. */
+    body { max-width: none; padding: 0; }
+    .instructions { display: none; }
+    .page-label { display: none; }
+  }
+
+  .tx .mark { font-family: 'Consolas', monospace; font-size: 11px; color: #777; letter-spacing: 0.04em; }
+  .tx h1 { font-size: 20px; margin: 4px 0 2px; }
+  .tx h2 { font-size: 15px; margin: 14px 0 6px; color: #1a3a66; }
+  .tx .src { font-size: 11px; color: #777; font-weight: normal; }
+  .tx .note { font-size: 12.5px; color: #444; margin: 2px 0 8px; line-height: 1.4; }
+  .tx .para { border-left: 3px solid #1a3a66; padding-left: 10px; margin: 0 0 10px; }
+  .tx .para .n { font-size: 11px; color: #1a3a66; font-weight: bold; text-transform: uppercase; letter-spacing: 0.05em; }
+  .tx .s { margin: 4px 0 7px; }
+  .tx .kk { font-size: 17px; line-height: 1.35; }
+  .tx .kk b { background: #fdf0cc; padding: 0 2px; border-radius: 2px; }
+  .tx .ru { font-size: 12.5px; color: #666; font-style: italic; }
+  .tx table.words { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+  .tx table.words td { border-bottom: 1px dotted #bbb; padding: 3px 6px; }
+  .tx table.words td.k { font-weight: bold; width: 25%; }
+  .tx table.words td.r { width: 25%; color: #444; }
+  .tx .gap .kk { line-height: 2.1; }
+  .tx .blank { display: inline-block; min-width: 92px; border-bottom: 1.5px solid #333; text-align: center;
+    font-size: 11px; color: #888; font-style: italic; line-height: 1; vertical-align: -4px; padding-top: 14px; }
+  .tx ol.plan { margin: 4px 0 0; padding-left: 22px; }
+  .tx ol.plan li { margin: 0 0 9px; font-size: 14.5px; }
+  .tx ol.plan .q { color: #444; }
+  .tx ol.plan .kw { font-size: 17px; font-weight: bold; display: block; margin-top: 1px; }
+  .tx .how { font-size: 13px; line-height: 1.45; background: #f2f5fa; border: 1px solid #c7d3e3; border-radius: 6px; padding: 8px 12px; margin-top: 12px; }
+  .tx .how p { margin: 2px 0; }
+  .tx .plain { border-top: 1px dashed #999; margin-top: 14px; }
+  .tx .plain-title { text-align: center; font-size: 18px; font-weight: bold; margin: 4px 0 6px; }
+  .tx .plain p { font-size: 16px; line-height: 1.5; text-indent: 1.5em; text-align: justify; margin: 0 0 6px; }
+  .tx .strip { border: 1px dashed #777; margin-top: 14px; padding: 3px 6px 4px; font-size: 12px; line-height: 1.3; text-align: justify; }
+  .tx .strip .mark { font-size: 8px; }
+  .tx .strip p { margin: 1px 0 0; text-indent: 1.2em; }
+ .tx @media print {
+    @page { size: A4; margin: 10mm; }
+  }
+  .tx .s { margin: 2px 0 5px; }
+  .tx .kk { font-size: 16px; line-height: 1.3; }
+  .tx table.words td { padding: 2px 6px; }
+  .tx h2 { margin: 10px 0 4px; }
+  .tx .plain { margin-top: 10px; }
+  .tx .strip { margin-top: 10px; }
+  .tx .add { font-size: 10.5px; color: #1a3a66; border: 1px solid #9fb3cf; border-radius: 3px; padding: 0 3px; vertical-align: 2px; white-space: nowrap; }
+
+  .tx { page-break-before: always; }
+  @media print { .tx { zoom: 0.88; } }
+</style>
+</head>
+<body>
+
+<body>
+
+<div class="instructions">
+  <p><b>Все доп. слова блока 6 (ур. 1–2, 3–4, 5–6, 7–8) в одном файле</b>: 2 листа с двух сторон + последний лист — текст ур. 5–6 «Әлемдегі ірі кітапханалар» с переводом. Каждый урок начинается с нового ряда.</p>
+  <p><b>На каждой карточке</b> — блок, урок и столбик учительницы (<b>ст. 1</b> / <b>ст. 2</b>), чтобы разрезанные карточки
+  не смешались и было видно, что учить первым.</p>
+  <p><b>Если принтер печатает с двух сторон (дуплекс):</b> в диалоге печати
+  включите "Печать на двух сторонах" / "Two-sided" и переплёт по
+  <b>длинному краю</b>. Тогда слово и перевод сразу окажутся на разных
+  сторонах одной карточки. Разрежьте лист по пунктирным линиям — получится 78 двусторонних карточек.</p>
+  <p><b>Если принтер печатает только с одной стороны:</b> напечатайте
+  первый лист (казахские слова), затем переверните эту же стопку листов и
+  вставьте обратно в лоток, чтобы напечатать второй лист (переводы) на
+  обратной стороне. Направление переворота зависит от принтера — лучше
+  сначала попробовать на одном листе и проверить, совпали ли слово и
+  перевод на одной карточке, прежде чем печатать весь тираж.</p>
+</div>
+<p class="page-label">Лист 1 — лицевая сторона: ур. 1–2 (ст. 1, ст. 2, тетрадь)</p>
+<div class="grid">
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 1</b></span>бағалы</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 1</b></span>білім</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 1</b></span>бұлақ</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 1</b></span>дана сөз</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 1</b></span>жинайды</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 1</b></span>шағын</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 1</b></span>мәлімет, ақпарат</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 1</b></span>тізім</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 1</b></span>көрсеттім</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 1</b></span>кейде</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 2</b></span>табу</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 2</b></span>әліппе</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 2</b></span>бөле</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 2</b></span>қымбат</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 2</b></span>ренжіту</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 2</b></span>құштарлық</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 2</b></span>рұқсат</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 2</b></span>ұста</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 2</b></span>жыртпа</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 2</b></span>ұқыпты</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>ст. 2</b></span>қуанды</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>мағына</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>жазба</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>қағаз</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>үшін</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>ойлау</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>пайымдау</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>әртүрлі</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>сауатты</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>дейді</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>білдіреді</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>қазына</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>әрқашан</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>ірі</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>алғашқы</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>арқылы</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>ешқашан</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 1–2 · <b>тетрадь</b></span>таусылмайды</div>
+  <div class="cell blank"></div>
+  <div class="cell blank"></div>
+</div>
+
+<p class="page-label">Лист 1 — обратная сторона (переводы, ячейки в каждом ряду зеркальны — для совпадения при печати)</p>
+<div class="grid p2">
+  <div class="cell">мудрое слово</div>
+  <div class="cell">родник</div>
+  <div class="cell">знание</div>
+  <div class="cell">ценное</div>
+
+  <div class="cell">список</div>
+  <div class="cell">сведение, информация</div>
+  <div class="cell">небольшое</div>
+  <div class="cell">собирает</div>
+
+  <div class="cell">букварь</div>
+  <div class="cell">найти</div>
+  <div class="cell">иногда</div>
+  <div class="cell">указал, показал</div>
+
+  <div class="cell">интерес</div>
+  <div class="cell">обидеть</div>
+  <div class="cell">дорогой</div>
+  <div class="cell">кузен, кузина</div>
+
+  <div class="cell">аккуратно, аккуратный</div>
+  <div class="cell">не рви</div>
+  <div class="cell">держи</div>
+  <div class="cell">разрешение</div>
+
+  <div class="cell">бумага</div>
+  <div class="cell">письмо</div>
+  <div class="cell">значение</div>
+  <div class="cell">обрадовался</div>
+
+  <div class="cell">разные</div>
+  <div class="cell">рассуждать</div>
+  <div class="cell">думать</div>
+  <div class="cell">для</div>
+
+  <div class="cell">сокровище</div>
+  <div class="cell">обозначает</div>
+  <div class="cell">говорят</div>
+  <div class="cell">грамотный</div>
+
+  <div class="cell">через</div>
+  <div class="cell">первый</div>
+  <div class="cell">крупный</div>
+  <div class="cell">всегда</div>
+
+  <div class="cell blank"></div>
+  <div class="cell blank"></div>
+  <div class="cell">не заканчивается</div>
+  <div class="cell">никогда</div>
+</div>
+
+<p class="page-label">Лист 2 — лицевая сторона: ур. 3–4, 5–6, 7–8</p>
+<div class="grid p2">
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 1</b></span>пайда болды</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 1</b></span>бұрын</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 1</b></span>ежелгі</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 1</b></span>мысырлық</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 1</b></span>қор</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 1</b></span>ұлт</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 1</b></span>ұлттық</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 1</b></span>мемлекет</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 1</b></span>қайраткер</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 2</b></span>басылым</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 2</b></span>рухани</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 2</b></span>қойма</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 2</b></span>оқырман</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 2</b></span>арнайы</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 2</b></span>жоба</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 2</b></span>сәулет</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 2</b></span>туынды</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 3–4 · <b>ст. 2</b></span>ескерткіш</div>
+  <div class="cell blank"></div>
+  <div class="cell blank"></div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 5–6 · <b>ст. 1</b></span>аумағы</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 5–6 · <b>ст. 1</b></span>саны</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 5–6 · <b>ст. 1</b></span>аса</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 5–6 · <b>ст. 2</b></span>қолжазба</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 5–6 · <b>ст. 2</b></span>сирек</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 5–6 · <b>ст. 2</b></span>жуық</div>
+  <div class="cell blank"></div>
+  <div class="cell blank"></div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 1</b></span>зерек</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 1</b></span>ғылым</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 1</b></span>мақтанба</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 1</b></span>қашық бол</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 1</b></span>асық бол</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 1</b></span>нәрсе</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 1</b></span>өсек</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 1</b></span>өтірік</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 2</b></span>мақтаншақ</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 2</b></span>еріншек</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 2</b></span>бекер мал шашпақ</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 2</b></span>талап</div>
+
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 2</b></span>еңбек</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 2</b></span>терең ой</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 2</b></span>қанағат</div>
+  <div class="cell kk"><span class="mark">блок 6 · ур. 7–8 · <b>ст. 2</b></span>рақым</div>
+</div>
+
+<p class="page-label">Лист 2 — обратная сторона (переводы, зеркально)</p>
+<div class="grid p2">
+  <div class="cell">египтянин</div>
+  <div class="cell">древний</div>
+  <div class="cell">раньше</div>
+  <div class="cell">появилось</div>
+
+  <div class="cell">государство</div>
+  <div class="cell">национальный</div>
+  <div class="cell">нация</div>
+  <div class="cell">фонд</div>
+
+  <div class="cell">клад, склад</div>
+  <div class="cell">духовный</div>
+  <div class="cell">печатное издание</div>
+  <div class="cell">деятель</div>
+
+  <div class="cell">архитектура</div>
+  <div class="cell">проект</div>
+  <div class="cell">специальный</div>
+  <div class="cell">читатель</div>
+
+  <div class="cell blank"></div>
+  <div class="cell blank"></div>
+  <div class="cell">памятник</div>
+  <div class="cell">произведение</div>
+
+  <div class="cell">рукопись</div>
+  <div class="cell">более</div>
+  <div class="cell">количество</div>
+  <div class="cell">территория</div>
+
+  <div class="cell blank"></div>
+  <div class="cell blank"></div>
+  <div class="cell">около</div>
+  <div class="cell">редко</div>
+
+  <div class="cell">держись подальше</div>
+  <div class="cell">не хвастайся</div>
+  <div class="cell">наука</div>
+  <div class="cell">прилежный</div>
+
+  <div class="cell">ложь, обман</div>
+  <div class="cell">сплетни</div>
+  <div class="cell">вещь, предмет</div>
+  <div class="cell">поторопись</div>
+
+  <div class="cell">стремление</div>
+  <div class="cell">тщеславие</div>
+  <div class="cell">ленивый</div>
+  <div class="cell">хвастун</div>
+
+  <div class="cell">благодать</div>
+  <div class="cell">удовлетворенность</div>
+  <div class="cell">глубокая мысль</div>
+  <div class="cell">труд</div>
+</div>
+
+<div class="tx">
+<div>
+  <div class="mark">казахский · бл. 6 · ур. 5–6 · текст от учителя</div>
+  <h1>Әлемдегі ірі кітапханалар</h1>
+  <p class="note">Текст учительницы (лист «VI бөлім»), без изменений. Слова урока выделены. Перевод под строкой — мой ✏️.</p>
+  <h2>Слова урока</h2>
+<table class="words">
+  <tr><td class="k">аумағы</td><td class="r">территория</td><td class="k">саны</td><td class="r">количество</td><td class="k">аса</td><td class="r">более</td></tr>
+  <tr><td class="k">қолжазба</td><td class="r">рукопись</td><td class="k">сирек</td><td class="r">редко</td><td class="k">жуық</td><td class="r">около</td></tr>
+</table>
+
+  <div class="para">
+    <div class="s"><div class="kk">Әлемдегі ірі кітапхана — Конгресс кітапханасы.</div>
+      <div class="ru">Крупная библиотека мира — Библиотека Конгресса.</div></div>
+    <div class="s"><div class="kk">Ол Вашингтон қаласында орналасқан.</div>
+      <div class="ru">Она находится в городе Вашингтоне.</div></div>
+    <div class="s"><div class="kk">Кітапханада үш ғимарат бар.</div>
+      <div class="ru">В библиотеке три здания.</div></div>
+    <div class="s"><div class="kk">Кітапхананың <b>аумағы</b> үлкен.</div>
+      <div class="ru">Территория библиотеки большая.</div></div>
+    <div class="s"><div class="kk">Кітап <b>саны</b> да көп.</div>
+      <div class="ru">И количество книг большое.</div></div>
+  </div>
+  <div class="para">
+    <div class="s"><div class="kk">Әлемдегі екінші ірі кітапхана — Ұлыбритания Ұлттық кітапханасы.</div>
+      <div class="ru">Вторая крупная библиотека мира — Национальная библиотека Великобритании.</div></div>
+    <div class="s"><div class="kk">Ол Лондон қаласында орналасқан.</div>
+      <div class="ru">Она находится в городе Лондоне.</div></div>
+    <div class="s"><div class="kk">Онда <b>сирек</b> кездесетін <b>қолжазба</b> мен кітаптар бар.</div>
+      <div class="ru">Там есть редкие (редко встречающиеся) рукописи и книги.</div></div>
+  </div>
+  <div class="para">
+    <div class="s"><div class="kk">Әлемдегі ірі кітапханалардың бірі — Ресей кітапханасы.</div>
+      <div class="ru">Одна из крупных библиотек мира — Российская библиотека.</div></div>
+    <div class="s"><div class="kk">Оны I Петр салдырған.</div>
+      <div class="ru">Её велел построить Пётр I.</div></div>
+    <div class="s"><div class="kk">Кітапханада 2 мыңға <b>жуық</b> кітап болған.</div>
+      <div class="ru">В библиотеке было около 2 тысяч книг.</div></div>
+  </div>
+  <div class="para">
+    <div class="s"><div class="kk">Қазақстанның ең ірі кітапханасы — Ұлттық кітапхана.</div>
+      <div class="ru">Самая крупная библиотека Казахстана — Национальная библиотека.</div></div>
+    <div class="s"><div class="kk">Ол Алматы қаласында орналасқан.</div>
+      <div class="ru">Она находится в городе Алматы.</div></div>
+    <div class="s"><div class="kk">Кітапхана 1931 жылы ашылған.</div>
+      <div class="ru">Библиотека открылась в 1931 году.</div></div>
+    <div class="s"><div class="kk">Ал 1991 жылдан «Ұлттық кітапхана» деп аталады.</div>
+      <div class="ru">А с 1991 года называется «Национальная библиотека».</div></div>
+    <div class="s"><div class="kk">Онда 14 оқу залы жұмыс істейді.</div>
+      <div class="ru">Там работают 14 читальных залов.</div></div>
+    <div class="s"><div class="kk">Кітапхана — Қазақстандағы тарихи, мәдени ескерткіштердің бірі.</div>
+      <div class="ru">Библиотека — один из исторических и культурных памятников Казахстана.</div></div>
+  </div>
+
+  <div class="plain">
+  <div class="mark" style="margin-top:8px">бл. 6 · ур. 5–6 · текст</div>
+  <div class="plain-title">Әлемдегі ірі кітапханалар</div>
+  <p>Әлемдегі ірі кітапхана — Конгресс кітапханасы. Ол Вашингтон қаласында орналасқан. Кітапханада үш ғимарат бар. Кітапхананың аумағы үлкен. Кітап саны да көп.</p>
+  <p>Әлемдегі екінші ірі кітапхана — Ұлыбритания Ұлттық кітапханасы. Ол Лондон қаласында орналасқан. Онда сирек кездесетін қолжазба мен кітаптар бар.</p>
+  <p>Әлемдегі ірі кітапханалардың бірі — Ресей кітапханасы. Оны I Петр салдырған. Кітапханада 2 мыңға жуық кітап болған.</p>
+  <p>Қазақстанның ең ірі кітапханасы — Ұлттық кітапхана. Ол Алматы қаласында орналасқан. Кітапхана 1931 жылы ашылған. Ал 1991 жылдан «Ұлттық кітапхана» деп аталады. Онда 14 оқу залы жұмыс істейді. Кітапхана — Қазақстандағы тарихи, мәдени ескерткіштердің бірі.</p>
+  </div>
+</div>
+</div>
+
+</body>
+</html>
