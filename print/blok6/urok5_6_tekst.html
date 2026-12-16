@@ -49,6 +49,12 @@
   .plain { margin-top: 10px; }
   .strip { margin-top: 10px; }
   .add { font-size: 10.5px; color: #1a3a66; border: 1px solid #9fb3cf; border-radius: 3px; padding: 0 3px; vertical-align: 2px; white-space: nowrap; }
+  .fp { border-left: 3px solid #1a3a66; padding-left: 8px; margin: 0 0 6px; font-size: 13.5px; line-height: 1.45; }
+  .fp .fk { color: #222; }
+  .fp .fr { color: #777; font-style: italic; font-size: 11.5px; }
+  .fp .fr::before { content: "("; } .fp .fr::after { content: ")"; }
+  .fp b { background: #fdf0cc; padding: 0 2px; border-radius: 2px; }
+  .fp .cut .fk { color: #999; text-decoration: line-through; text-decoration-color: #bbb; }
 </style>
 </head>
 <body>
@@ -56,53 +62,21 @@
 <div class="sheet">
   <div class="mark">казахский · бл. 6 · ур. 5–6 · текст от учителя</div>
   <h1>Әлемдегі ірі кітапханалар</h1>
-  <p class="note">Текст учительницы (лист «VI бөлім»), сокращён по просьбе мамы: убраны три предложения (три здания, 1991 год, 14 залов), остальное слово в слово. Слова урока выделены. Перевод под строкой — мой ✏️.</p>
+  <p class="note">Полный текст учительницы (лист «VI бөлім») с переводом ✏️. Слова урока выделены. Зачёркнутые предложения в текст для учёбы не вошли (сокращено по просьбе мамы).</p>
   <h2>Слова урока</h2>
 <table class="words">
   <tr><td class="k">аумағы</td><td class="r">территория</td><td class="k">саны</td><td class="r">количество</td><td class="k">аса</td><td class="r">более</td></tr>
   <tr><td class="k">қолжазба</td><td class="r">рукопись</td><td class="k">сирек</td><td class="r">редко</td><td class="k">жуық</td><td class="r">около</td></tr>
 </table>
-
-  <div class="para">
-    <div class="s"><div class="kk">Әлемдегі ірі кітапхана — Конгресс кітапханасы.</div>
-      <div class="ru">Крупная библиотека мира — Библиотека Конгресса.</div></div>
-    <div class="s"><div class="kk">Ол Вашингтон қаласында орналасқан.</div>
-      <div class="ru">Она находится в городе Вашингтоне.</div></div>
-    <div class="s"><div class="kk">Кітапхананың <b>аумағы</b> үлкен.</div>
-      <div class="ru">Территория библиотеки большая.</div></div>
-    <div class="s"><div class="kk">Кітап <b>саны</b> да көп.</div>
-      <div class="ru">И количество книг большое.</div></div>
-  </div>
-  <div class="para">
-    <div class="s"><div class="kk">Әлемдегі екінші ірі кітапхана — Ұлыбритания Ұлттық кітапханасы.</div>
-      <div class="ru">Вторая крупная библиотека мира — Национальная библиотека Великобритании.</div></div>
-    <div class="s"><div class="kk">Ол Лондон қаласында орналасқан.</div>
-      <div class="ru">Она находится в городе Лондоне.</div></div>
-    <div class="s"><div class="kk">Онда <b>сирек</b> кездесетін <b>қолжазба</b> мен кітаптар бар.</div>
-      <div class="ru">Там есть редкие (редко встречающиеся) рукописи и книги.</div></div>
-  </div>
-  <div class="para">
-    <div class="s"><div class="kk">Әлемдегі ірі кітапханалардың бірі — Ресей кітапханасы.</div>
-      <div class="ru">Одна из крупных библиотек мира — Российская библиотека.</div></div>
-    <div class="s"><div class="kk">Оны I Петр салдырған.</div>
-      <div class="ru">Её велел построить Пётр I.</div></div>
-    <div class="s"><div class="kk">Кітапханада 2 мыңға <b>жуық</b> кітап болған.</div>
-      <div class="ru">В библиотеке было около 2 тысяч книг.</div></div>
-  </div>
-  <div class="para">
-    <div class="s"><div class="kk">Қазақстанның ең ірі кітапханасы — Ұлттық кітапхана.</div>
-      <div class="ru">Самая крупная библиотека Казахстана — Национальная библиотека.</div></div>
-    <div class="s"><div class="kk">Ол Алматы қаласында орналасқан.</div>
-      <div class="ru">Она находится в городе Алматы.</div></div>
-    <div class="s"><div class="kk">Кітапхана 1931 жылы ашылған.</div>
-      <div class="ru">Библиотека открылась в 1931 году.</div></div>
-    <div class="s"><div class="kk">Кітапхана — Қазақстандағы тарихи, мәдени ескерткіштердің бірі.</div>
-      <div class="ru">Библиотека — один из исторических и культурных памятников Казахстана.</div></div>
-  </div>
+  <div class="fp"><span class="fs"><span class="fk">Әлемдегі ірі кітапхана — Конгресс кітапханасы.</span> <span class="fr">Крупная библиотека мира — Библиотека Конгресса.</span></span> <span class="fs"><span class="fk">Ол Вашингтон қаласында орналасқан.</span> <span class="fr">Она находится в городе Вашингтоне.</span></span> <span class="fs cut"><span class="fk">Кітапханада үш ғимарат бар.</span> <span class="fr">В библиотеке три здания.</span></span> <span class="fs"><span class="fk">Кітапхананың <b>аумағы</b> үлкен.</span> <span class="fr">Территория библиотеки большая.</span></span> <span class="fs"><span class="fk">Кітап <b>саны</b> да көп.</span> <span class="fr">И количество книг большое.</span></span></div>
+  <div class="fp"><span class="fs"><span class="fk">Әлемдегі екінші ірі кітапхана — Ұлыбритания Ұлттық кітапханасы.</span> <span class="fr">Вторая крупная библиотека мира — Национальная библиотека Великобритании.</span></span> <span class="fs"><span class="fk">Ол Лондон қаласында орналасқан.</span> <span class="fr">Она находится в городе Лондоне.</span></span> <span class="fs"><span class="fk">Онда <b>сирек</b> кездесетін <b>қолжазба</b> мен кітаптар бар.</span> <span class="fr">Там есть редкие (редко встречающиеся) рукописи и книги.</span></span></div>
+  <div class="fp"><span class="fs"><span class="fk">Әлемдегі ірі кітапханалардың бірі — Ресей кітапханасы.</span> <span class="fr">Одна из крупных библиотек мира — Российская библиотека.</span></span> <span class="fs"><span class="fk">Оны I Петр салдырған.</span> <span class="fr">Её велел построить Пётр I.</span></span> <span class="fs"><span class="fk">Кітапханада 2 мыңға <b>жуық</b> кітап болған.</span> <span class="fr">В библиотеке было около 2 тысяч книг.</span></span></div>
+  <div class="fp"><span class="fs"><span class="fk">Қазақстанның ең ірі кітапханасы — Ұлттық кітапхана.</span> <span class="fr">Самая крупная библиотека Казахстана — Национальная библиотека.</span></span> <span class="fs"><span class="fk">Ол Алматы қаласында орналасқан.</span> <span class="fr">Она находится в городе Алматы.</span></span> <span class="fs"><span class="fk">Кітапхана 1931 жылы ашылған.</span> <span class="fr">Библиотека открылась в 1931 году.</span></span> <span class="fs cut"><span class="fk">Ал 1991 жылдан «Ұлттық кітапхана» деп аталады.</span> <span class="fr">А с 1991 года называется «Национальная библиотека».</span></span> <span class="fs cut"><span class="fk">Онда 14 оқу залы жұмыс істейді.</span> <span class="fr">Там работают 14 читальных залов.</span></span> <span class="fs"><span class="fk">Кітапхана — Қазақстандағы тарихи, мәдени ескерткіштердің бірі.</span> <span class="fr">Библиотека — один из исторических и культурных памятников Казахстана.</span></span></div>
 
   <div class="plain">
   <div class="mark" style="margin-top:8px">бл. 6 · ур. 5–6 · текст</div>
   <div class="plain-title">Әлемдегі ірі кітапханалар</div>
+  <p class="note" style="text-align:center;text-indent:0;font-size:12px">для учёбы — сокращённый</p>
   <p>Әлемдегі ірі кітапхана — Конгресс кітапханасы. Ол Вашингтон қаласында орналасқан. Кітапхананың аумағы үлкен. Кітап саны да көп.</p>
   <p>Әлемдегі екінші ірі кітапхана — Ұлыбритания Ұлттық кітапханасы. Ол Лондон қаласында орналасқан. Онда сирек кездесетін қолжазба мен кітаптар бар.</p>
   <p>Әлемдегі ірі кітапханалардың бірі — Ресей кітапханасы. Оны I Петр салдырған. Кітапханада 2 мыңға жуық кітап болған.</p>
